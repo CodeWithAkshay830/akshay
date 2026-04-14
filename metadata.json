@@ -1,0 +1,6 @@
+{
+  "name": "NutriQuest",
+  "description": "A gamified smart nutrition assistant that helps you make better food choices, track your health goals, and stay motivated through challenges.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["AI-powered food analysis", "Gamified challenges", "Wearable integration", "Personalized recommendations"]
+}
